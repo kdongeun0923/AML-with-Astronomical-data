@@ -56,6 +56,7 @@ Error per galaxy: `dz = (predicted z - true z) / (1 + true z)`
 | File | Contents |
 |---|---|
 | [`notebook.ipynb`](notebook.ipynb) | full analysis with code, outputs, figures and notes on each hypothesis |
+| [`diary/`](diary/README.md) | week-by-week research diary: hypotheses, mistakes, checks and handwritten derivations |
 | [`query.sql`](query.sql) | SkyServer query used to get the data |
 | [`requirements.txt`](requirements.txt) | Python packages |
 
